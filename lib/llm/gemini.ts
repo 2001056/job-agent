@@ -24,7 +24,9 @@ function getGeminiClient(): GoogleGenAI {
   return new GoogleGenAI({ apiKey });
 }
 
-const MODEL = 'llama-3.3-70b-versatile';
+// llama-3.3-70b-versatile은 2026-08-16에 Groq에서 종료됐다 (Groq 공식 대체 모델: openai/gpt-oss-120b)
+// https://console.groq.com/docs/deprecations
+const MODEL = process.env.GROQ_MODEL ?? 'openai/gpt-oss-120b';
 
 // 시스템 프롬프트 앞에 항상 삽입 — 한국어 강제
 const KOREAN_SYSTEM =

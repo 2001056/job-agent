@@ -107,6 +107,8 @@ feedback.passed = feedback.score >= 70; // LLM 판단 결정론적 override
 
 ```env
 GEMINI_API_KEY=            # https://aistudio.google.com/apikey
+GROQ_API_KEY=              # https://console.groq.com/keys
+GROQ_MODEL=                # 기본 openai/gpt-oss-120b
 NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_ROLE_KEY= # Supabase > Project Settings > API > service_role
